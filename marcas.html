@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROMANCEN</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="marcas.css" />
+  <link rel="icon" type="image/x-icon" href="Romance_(6)[1].png" />
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a href="index.html" class="navbar-brand logo">
+          <img src="Romance_(6)[1].png" alt="Logo Romancen" />
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="marcas.html">Marcas</a></li>
+            <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="sobrenosotros.html">Sobre Nosotros</a></li>
+          </ul>
+        </div>
+        <div class="nav-horizontal-layout__action-item--KZBne">
+          <form class="d-flex search-form" role="search" onsubmit="event.preventDefault(); performSearch();">
+            <i class="fas fa-search search-icon" onclick="performSearch()"></i>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="36f72eaaaf2e89f7a192d9ae89962126.jpg" class="d-block w-100" alt="Imagen 1" />
+      </div>
+      <div class="carousel-item">
+        <img src="1 melu.jpeg" class="d-block w-100" alt="Imagen 2" />
+      </div>
+      <div class="carousel-item">
+        <img src="KARITE.jpg" class="d-block w-100" alt="Imagen 3" />
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+
+  <main class="pt-5 mt-5">
+    <h2 class="g text-center mb-4">Marcas Destacadas</h2>
+    <section class="container mt-5">
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card h-100 card-pink">
+            <div class="card-body">
+              <img src="1 KALI BY.jpeg" alt="KALIYA BEAUTY" class="imagen-marca" />
+              <h3 class="card-title text-center fw-bold">KALIYA BEAUTY</h3>
+              <p class="card-text">Kaliya Beauty ofrece una gama de productos que combinan fórmulas prácticas con ingredientes cuidadores...</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 card-pink">
+            <div class="card-body">
+              <img src="1meku.jpeg" alt="RIMOCOO" class="imagen-marca" />
+              <h3 class="card-title text-center fw-bold">MEIKE GLAMOUR</h3>
+              <p class="card-text">estaca por su diversidad de productos accesibles y originales: desde rubores en crema, gloss con diseños llamativos, hasta productos de cuidado para las pestañas o fórmulas con ingredientes naturales como extracto de arroz. Sus texturas parecen suaves, cómodas, muchas veces ligeras, ideales para looks diarios y para quienes prefieren cosmética versátil.</p>
+            </div>
+          </div>
+        </div>
+ <div class="col-md-4">
+          <div class="card h-100 card-pink">
+            <div class="card-body">
+              <img src="1 SHINE.jpeg" alt="RIMOCOO" class="imagen-marca" />
+              <h3 class="card-title text-center fw-bold">SHINE</h3>
+              <p class="card-text">Con una amplia gama de tonos y productos, permite crear desde looks cotidianos hasta maquillajes más audaces, manteniendo siempre una excelente pigmentación.</p>
+            </div>
+          </div>
+        </div>
+
+         <div class="col-md-4">
+          <div class="card h-100 card-pink">
+            <div class="card-body">
+              <img src="1Beaty.png" alt="RIMOCOO" class="imagen-marca" />
+              <h3 class="card-title text-center fw-bold">Beanty</h3>
+              <p class="card-text">Se caracteriza por su versatilidad y precios accesibles, brindando opciones para todos los estilos y ocasiones sin comprometer la calidad.</p>
+            </div>
+          </div>
+        </div>
+   <div class="col-md-4">
+          <div class="card h-100 card-pink">
+            <div class="card-body">
+              <img src="FANY 2.jpeg" alt="RIMOCOO" class="imagen-marca" />
+              <h3 class="card-title text-center fw-bold">FASHION</h3>
+              <p class="card-text">Ideal para quienes buscan tendencia y creatividad, sus productos combinan colores modernos y fórmulas resistentes, asegurando un acabado profesional.</p>
+            </div>
+          </div>
+        </div>
+         <div class="col-md-4">
+          <div class="card h-100 card-pink">
+            <div class="card-body">
+              <img src="1 RIMOCOCO.jpeg" alt="RIMOCOO" class="imagen-marca" />
+              <h3 class="card-title text-center fw-bold">ROMOCOCO</h3>
+              <p class="card-text">Tiene una estética muy juvenil y divertida, con variedad de fórmulas que prometen colores vibrantes, buena pigmentación y acabados luminosos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="social-links">
+      <a href="https://wa.me/TUNUMERO" target="_blank" class="social-icon whatsapp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://www.instagram.com/romancet_?igsh=N3RscWE0dm4zYnlm" target="_blank" class="social-icon instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.facebook.com/TUUSUARIO/" target="_blank" class="social-icon facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+    </div>
+    <p class="derechos">&copy; 2025 Litcen & Mikaela</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function performSearch() {
+      window.location.href = "buscador.html";
+    }
+  </script>
+</body>
+</html>

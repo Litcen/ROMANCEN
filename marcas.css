@@ -1,0 +1,338 @@
+/* ---- CONFIGURACIÓN BASE ---- */
+html {
+  font-size: 1rem;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #000000;
+}
+
+/* ---- NAVBAR ---- */
+.navbar.fixed-top {
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+}
+
+.navbar {
+  background-color: #000000 !important;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  position: relative;
+  top: 0.5rem;
+  left: -2rem;
+  padding-left: 0;
+  padding-right: 5rem;
+  margin-right: 1.7rem;
+}
+
+.logo img {
+  height: 5rem;
+  width: auto;
+  display: block;
+}
+
+/* ---- LINKS DE NAVEGACIÓN ---- */
+.nav-link {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ffffff;
+  padding: 0 1.2rem;
+  transition: color 0.2s ease-in-out;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+}
+
+.nav-link:hover {
+  color: #e60073;
+}
+
+.nav-link.active {
+  color: #ffffff;
+  font-weight: 600;
+  border-bottom: 2px solid #ffffff;
+  padding-bottom: calc(0.3rem - 2px);
+}
+
+/* ---- BOTÓN DE BÚSQUEDA ---- */
+.search-form {
+  background: #e60073;
+  border: none;
+  color: #fff;
+  font-size: 1.2rem;
+  border-radius: 50%;
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.8s ease, transform 0.8s ease;
+  position: relative;
+  top: 0.2rem;
+  left: 3rem;
+}
+
+.search-icon {
+  color: #ffffff;
+  margin-left: 0.2rem;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.search-icon:hover {
+  color: #000000;
+}
+
+/* ---- SECCIÓN ENCABEZADO ---- */
+.blog-header-section {
+  background-color: #e60073;
+  text-align: center;
+  padding: 4rem 2rem;
+  margin-bottom: 3rem;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.blog-header-section h1,
+.blog-header-section h2 {
+  color: #ffffff;
+}
+
+/* ---- CONTENIDO PRINCIPAL ---- */
+.content-section {
+  padding: 3rem 2rem;
+  background-color: #100c0e;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  margin-bottom: 3rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---- TARJETAS ---- */
+.stylish-card,
+.card-pink {
+  border: 3px solid #e60073;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  background: #100c0e;
+  padding: 30px;
+  margin: 1.5rem auto;/* 🔹 Ensancha las tarjetas al 100% del contenedor */
+  max-width: 40rem; /* 🔹 Tamaño máximo para mantener proporción */
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.stylish-card:hover,
+.card-pink:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 40px #e60073;
+}
+
+/* ---- TÍTULO DE TARJETAS ---- */
+.card-title {
+  color: #ffffff;
+  font-family: 'Playfair Display', serif;
+  font-size: rem; /* 🔹 Ajuste más equilibrado */
+  font-style: italic;
+  text-align: center;
+}
+
+/* ---- TEXTO DE TARJETAS ---- */
+.card-text {
+  font-size: 1.05rem;
+  line-height: 1.7rem;
+  color: #ffffff;
+  text-align: justify;
+}
+
+/* ---- IMÁGENES DE LAS MARCAS ---- */
+.imagen-marca {
+  width: 11rem;
+  height: 13rem;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 1rem;
+}
+
+/* ---- TÍTULOS GENERALES ---- */
+
+.g {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3rem;
+  font-style: italic;
+  text-align: center;
+  color: #e60073;
+  margin: 5rem 0 3rem;
+  letter-spacing: 1.5px;
+  position: relative;
+}
+
+/* ---- CARRUSEL ---- */
+.carousel {
+  width: 100%;
+  max-height: 46rem;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 46rem;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 15%;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+}
+
+.carousel-caption h5 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #e60073;
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+.carousel-caption .btn:hover {
+  background-color: black;
+  color: #ffffff;
+}
+
+/* ---- DISTRIBUCIÓN ---- */
+.main-container {
+  max-width: 1400px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+}
+
+.row.g-4 {
+  gap: 3rem; /* 🔹 Menor separación, se ven más integradas */
+  justify-content: center;
+}
+
+/* ---- PIE DE PÁGINA ---- */
+footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0.5rem;
+  margin-top: 2rem;
+  border-top: 2px solid #e60073;
+}
+
+footer a:not(.social-icon) {
+  display: none;
+}
+
+.derechos {
+  font-size: 0.9rem;
+  color: #e60073;
+}
+
+.social-links {
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.social-links a {
+  color: #e60073;
+  text-decoration: none;
+  font-size: 2rem;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+@media screen and (max-width: 1300px) {
+    
+    /* Barra de navegación fija */
+    .navbar.fixed-top {
+        z-index: 9;
+    }
+
+    .navbar .container {
+        display: flex;
+        align-items: center;
+        justify-content: center; /* Centra el contenido */
+        padding: 0 10px;
+    }
+
+    .logo img {
+        height: 3rem;
+    }
+
+    /* Enlaces activos en la navbar */
+    .nav-link.active {
+        color: white;
+        font-weight: 600;
+        border-bottom: 2px solid #FFFFFF;
+        padding-bottom: calc(0.3rem - 2px);
+    }
+
+    .navbar-nav .nav-item:last-child {
+        border-right: 2px solid #fff;
+        padding-right: 1rem;
+        margin-right: 1.5rem;
+    }
+
+    /* Botón de búsqueda */
+    .search-btn:hover {
+        background: #e60073;
+        transform: rotate(10deg) scale(1.1);
+    }
+
+    /* Icono de búsqueda */
+    .search-form {
+        width: 2rem;
+        height: 2rem;
+        left: 0.3rem;
+    }
+
+    /* Carrusel de productos */
+    .products-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        gap: 1rem;
+        padding: 1rem;
+
+        /* Ocultar scrollbar */
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .products-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .product-card {
+        flex: 0 0 80%; /* Tamaño relativo al viewport */
+        scroll-snap-align: center;
+        border-radius: 10px;
+        background: #111;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+}

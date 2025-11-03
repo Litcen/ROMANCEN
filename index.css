@@ -1,0 +1,539 @@
+:root {
+  --color-pink: #e60073; /* 💖 Nuevo color principal */
+  --color-dark: #000000;
+  --color-light: #ffffff;
+}
+
+html {
+  font-size: 1rem;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: var(--color-dark);
+}
+
+/* ---- NAVBAR ---- */
+.navbar.fixed-top {
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+}
+
+.navbar {
+  background-color: var(--color-dark) !important;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  position: relative;
+  top: 0.5rem;
+  left: -2rem;
+  padding-right: 5rem;
+  margin-right: 1.7rem;
+}
+
+.logo img {
+  height: 5rem;
+  width: auto;
+  display: block;
+}
+
+/* ---- LINKS DE NAVEGACIÓN ---- */
+.nav-link {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-light);
+  padding: 0 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+  transition: color 0.2s ease-in-out;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.nav-link:hover {
+  color: var(--color-pink);
+}
+
+.nav-link.active {
+  color: var(--color-light);
+  font-weight: 600;
+  border-bottom: 2px solid var(--color-light);
+  padding-bottom: calc(0.3rem - 2px);
+}
+
+/* ---- BOTÓN DE BÚSQUEDA ---- */
+.search-form {
+  background: var(--color-pink);
+  border: none;
+  color: #fff;
+  font-size: 1.2rem;
+  border-radius: 50%;
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.8s ease, transform 0.8s ease;
+  position: relative;
+  top: 0.2rem;
+  left: 3rem;
+}
+
+.search-icon {
+  color: #ffffff;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.search-icon:hover {
+  color: #000000;
+}
+#carouselExampleCaptions {
+    /* Altura fija para el contenedor del carrusel */
+    height: 41rem; 
+    width: 100%;
+    overflow: hidden;
+    /* Margin-top para compensar el header fijo */
+    margin-top: 5rem; /* Ajustado para que empiece justo debajo del navbar */
+}
+
+/* Aplicaremos el empuje al contenido principal para que no quede cubierto */
+main {
+    /* Reducimos el margin-top del main ya que el carrusel tiene un margin-top fijo */
+    margin-top: 1rem; 
+    padding: 0 0.5rem;
+}
+
+
+/* Altura de las imágenes y video para que se ajusten al contenedor del carrusel */
+.carousel-item img,
+.carousel-item video {
+    width: 100%;
+    /* La altura debe ser 100% del contenedor #carouselExampleCaptions */
+    height: 100%; 
+    object-fit: cover;
+}
+
+/* Altura del carrusel en MÓVILES (se mantiene el ajuste responsive) */
+@media screen and (max-width: 992px) {
+    #carouselExampleCaptions {
+        height: 20rem; /* Un poco menos para tabletas */
+    }
+}
+
+@media screen and (max-width: 576px) {
+    #carouselExampleCaptions {
+        height: 15rem; /* Altura más cómoda para móviles */
+        margin-top: 4rem; /* Ajuste para el header más pequeño en móvil */
+    }
+    
+    .carousel-item img,
+    .carousel-item video {
+        height: 100%; 
+    }
+    
+    /* Mantenemos el ajuste responsive del main para móviles, pero la altura es menor */
+    main { 
+        margin-top: 1rem; 
+        padding: 0 0.5rem; 
+    }
+}
+  /* ---- CARRUSEL ---- */
+  .carousel {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #000;
+  }
+
+  .carousel-item {
+    height: 100vh;
+    position: relative;
+  }
+
+  .carousel-item img,
+  .carousel-item video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+  .carousel-caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    text-align: center;
+    color: #fff;
+    max-width: 800px;
+    width: 90%;
+  }
+
+  .carousel-caption h5 {
+    font-size: 3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1.2rem;
+    color: #f2f2f2;
+    line-height: 1.4;
+  }
+
+
+
+/* Ajuste responsive para pantallas pequeñas */
+@media screen and (max-width: 768px) {
+    .carousel-caption h5 {
+        /* Tamaño más razonable para dispositivos móviles */
+        font-size: 2.5rem; 
+    }
+
+    .carousel-caption p {
+        /* Tamaño más razonable para dispositivos móviles */
+        font-size: 1.2rem;
+    }
+}
+/* ---- TÍTULOS ---- */
+.rholamm {
+  color: var(--color-light);
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 12px rgba(230, 0, 115, 0.9);
+}
+
+.section-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.4rem;
+  text-align: center;
+  color: var(--color-pink);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+}
+
+/* ---- SECCIONES ---- */
+.content-section,
+.product-showcase,
+.blog-header-section {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 2rem 1.5rem;
+  margin-bottom: 1.8rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---- PRODUCTOS ---- */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  justify-content: center;
+}
+
+.product-card {
+  background-color: #1e1e1e;
+  border: 1px solid var(--color-pink);
+  border-radius: 10px;
+  overflow: hidden;
+  color: var(--color-light);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.8);
+}
+
+.product-image-container img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+  cursor: pointer;
+}
+
+.product-card:hover .product-image-container img {
+  transform: scale(1.05);
+}
+
+/* ---- MODAL (pantalla completa al hacer clic) ---- */
+#imageModal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.95);
+  justify-content: center;
+  align-items: center;
+}
+
+#imageModal img {
+  max-width: 90%;
+  max-height: 90%;
+  border: 3px solid var(--color-pink);
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(230, 0, 115, 0.8);
+  animation: zoomIn 0.3s ease;
+}
+
+#closeModal {
+  position: absolute;
+  top: 25px;
+  right: 40px;
+  color: var(--color-light);
+  font-size: 3rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+  z-index: 10000;
+}
+
+#closeModal:hover {
+  color: var(--color-pink);
+  transform: scale(1.2);
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.7); opacity: 0.6; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* ---- DETALLES DEL PRODUCTO ---- */
+.product-details {
+  padding: 1.2rem;
+  flex-grow: 1;
+}
+
+.product-brand {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-pink);
+  margin-bottom: 0.5rem;
+}
+
+.product-name {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0.3rem 0;
+  color: var(--color-pink);
+}
+
+.product-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-pink);
+  margin: 0.8rem 0;
+}
+
+.product-description {
+  color: #ccc;
+  font-size: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+
+/* ---- SECCIÓN DE COMENTARIOS ---- */
+
+/* Estilo para el título de la sección de comentarios */
+.hola {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem; /* Un poco más pequeño que section-title */
+    text-align: center;
+    color: var(--color-pink); /* Título en rosa */
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    margin-top: 3rem; /* Espacio superior */
+}
+
+/* Contenedor principal de la caja de comentarios */
+.comentarios-container {
+    max-width: 800px;
+    margin: 0 auto 3rem auto; /* Centrar y añadir margen inferior */
+    padding: 2.5rem;
+    background-color: #1e1e1e; /* Gris oscuro para contraste */
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7); /* Sombra intensa */
+    border: 1px solid var(--color-pink); /* Borde rosa sutil */
+}
+
+/* Área de texto para el comentario */
+#comentario {
+    width: 100%;
+    min-height: 120px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 2px solid var(--color-pink); /* Borde rosa al inicio */
+    border-radius: 8px;
+    background-color: var(--color-dark); /* Fondo negro */
+    color: var(--color-light); /* Texto blanco */
+    font-size: 1rem;
+    resize: vertical; /* Permitir solo redimensionamiento vertical */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto al enfocar el área de texto */
+#comentario:focus {
+    outline: none;
+    border-color: var(--color-light); /* Borde blanco al enfocar */
+    box-shadow: 0 0 10px rgba(230, 0, 115, 0.8); /* Sombra rosa brillante */
+}
+
+/* Estilo del botón "Publicar" */
+.comentarios-container button {
+    background-color: var(--color-pink);
+    color: var(--color-light);
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: block; /* Ocupa todo el ancho */
+    width: 100%;
+}
+
+/* Efecto al pasar el cursor sobre el botón */
+.comentarios-container button:hover {
+    background-color: #ff3399; /* Rosa más claro */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(230, 0, 115, 0.6);
+}
+
+/* Lista donde se muestran los comentarios */
+#lista-comentarios {
+    list-style: none;
+    padding: 0;
+    margin-top: 2rem;
+}
+
+/* Estilo de cada comentario individual */
+#lista-comentarios li {
+    background-color: var(--color-dark); /* Fondo negro para cada comentario */
+    border-left: 5px solid var(--color-pink); /* Línea rosa como acento */
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    color: #ccc; /* Texto gris claro */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    font-size: 1rem;
+}
+
+/* Si quieres que se vea mejor el nombre de usuario o fecha (asumiendo que los añades) */
+#lista-comentarios li strong {
+    color: var(--color-pink);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media screen and (max-width: 576px) {
+    .comentarios-container {
+        padding: 1.5rem;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .hola {
+        font-size: 1.6rem;
+    }
+
+    .comentarios-container button {
+        padding: 0.6rem 1.5rem;
+    }
+}
+/* ---- PIE DE PÁGINA ---- */
+footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0.5rem;
+  margin-top: 1.5rem;
+  border-top: 2px solid var(--color-pink);
+}
+
+footer a:not(.social-icon) {
+  display: none;
+}
+
+.derechos {
+  font-size: 0.9rem;
+  color: var(--color-pink);
+}
+
+.social-links {
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.social-links a {
+  color: var(--color-pink);
+  text-decoration: none;
+  font-size: 2rem;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+/* ---- RESPONSIVE ---- */
+@media screen and (max-width: 576px) {
+  .navbar.fixed-top { z-index: 9; }
+  .navbar .container { display: flex; align-items: center; justify-content: center; padding: 0 10px; }
+  .logo img { height: 3rem; }
+  .nav-link.active { color: white; font-weight: 600; border-bottom: 2px solid #FFFFFF; padding-bottom: calc(0.3rem - 2px); }
+  .navbar-nav .nav-item:last-child { border-right: 2px solid #fff; padding-right: 1rem; margin-right: 1.5rem; }
+  .search-form { width: 2rem; height: 2rem; left: 0.3rem; }
+  .products-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; justify-items: center; }
+  .product-card { width: 95%; }
+  .product-image-container img { height: 220px; }
+  .product-details { padding: 1rem; }
+  .product-name { font-size: 1.2rem; }
+  .product-price { font-size: 1.1rem; }
+  .product-description { font-size: 0.85rem; }
+  main { margin-top: 100px; padding: 0 0.5rem; }
+  .section-title { font-size: 1.4rem; margin-bottom: 1rem; }
+  .social-links a { font-size: 1.5rem; }
+  .derechos { font-size: 0.8rem; }
+  #imageModal img { max-width: 95%; max-height: 80%; }
+  #closeModal { font-size: 2rem; top: 10px; right: 20px; }
+}
